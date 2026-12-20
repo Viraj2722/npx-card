@@ -79,14 +79,14 @@ const questions = [
       {
         name: `Send me an ${chalk.green.bold("email")}?`,
         value: async () => {
-          await open("mailto:virajwalavalkar@skiff.com");
+          await open("mailto:virajwalavalkar90982@gmail.com");
           console.log("- Done, see you soon at inbox!");
         },
       },
       {
         name: `Download my ${chalk.magentaBright.bold("Resume")}?`,
         value: async () => {
-          await open("https://api.dedomil.workers.dev/files/cv.pdf");
+          await open("https://drive.google.com/uc?export=download&id=1nYVndLGx4K9YMpx_cjC8vaP6hyUSPDst");
           console.log("- Resume opened in browser!");
         },
       },

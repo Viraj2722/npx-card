@@ -1,6 +1,6 @@
 {
   "name": "viraj",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "My npx card to contact me from terminal",
   "main": "index.js",
   "bin": {
@@ -9,7 +9,7 @@
   "scripts": {
     "test": "node ."
   },
-  "author": "viraj <virajwalavalkar@skiff.com>",
+  "author": "viraj <virajwalavalkar90982@gmail.com>",
   "license": "ISC",
   "dependencies": {
     "boxen": "^4.2.0",
